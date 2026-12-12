@@ -134,7 +134,7 @@ Diwali-Sales-Analysis/
 2. Install the required Python libraries.
 3. Open Jupyter Notebook.
 4. Open [sales_analysis_python_project.ipynb](./sales_analysis_python_project.ipynb).
-5. Make sure the [CSV dataset](./your_dataset.csv) is available in the correct folder
+5. Make sure the [CSV dataset](./Diwali Sales Data.csv) is available in the correct folder
 6. Run all the cells to view the analysis and visualizations.
 
 ### Install Required Libraries
